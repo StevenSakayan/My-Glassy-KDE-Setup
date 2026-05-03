@@ -1,0 +1,39 @@
+/* General toolbar and window */
+window,
+#main-window,
+#toolbar-menubar,
+#TabsToolbar,
+#PersonalToolbar,
+#navigator-toolbox,
+#sidebar-box {
+background-color: rgba(0,0,0,0) !important;  /* fully transparent */
+-moz-appearance: none !important;
+background-image: none !important;
+backdrop-filter: blur(10px) !important;
+-webkit-backdrop-filter: blur(10px) !important;
+}
+
+/* Nav bar */
+#nav-bar {
+background-color: rgba(0,0,0,0) !important;  /* fully transparent */
+-moz-appearance: none !important;
+background-image: none !important;
+backdrop-filter: blur(10px) !important;
+-webkit-backdrop-filter: blur(10px) !important;
+}
+
+/* All tabs */
+.tab-background {
+  background: rgba(0,0,0,0) !important; /* fully transparent */
+  -moz-appearance: none !important;
+  background-image: none !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+}
+
+/* Selected tab */
+.tabbrowser-tab[selected="true"] .tab-background {
+  background: rgba(255,255,255,0.2) !important;
+  border-radius: 8px 8px 0 0 !important; /* match native tab shape */
+  overflow: hidden !important; /* ensures highlight doesn't bleed */
+}
