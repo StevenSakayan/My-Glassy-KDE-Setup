@@ -1,8 +1,10 @@
-# My-Glassy-KDE-Setup
+# My Glassy KDE Setup
 ### SO!
 
 You like glassy windows on KDE don't you?
 This is my guide on what I did for my setup!
+
+## 0.5. Clone this repo! It has some modded theme files that you will need to download and use.
 
 ## 1. Better Blur DX
 Install this: https://github.com/xarblu/kwin-effects-better-blur-dx This enables your programs to actually have a transparent and glass look to it.
@@ -41,7 +43,19 @@ Then install my own modified theme, the folder is called **KvGlassyDark** in thi
 <img width="503" height="64" alt="Screenshot_20260503_112344" src="https://github.com/user-attachments/assets/8df57238-187f-4182-b06e-91025da35496" />
 
 ***
-## 4. Konsole Transparency
+## 4. Widget Transparency
+
+<img width="536" height="494" alt="Screenshot_20260503_115819" src="https://github.com/user-attachments/assets/c3ce60ac-718b-47b4-af74-aea081487a93" />
+
+Use my **breeze-dark-transparent** theme by placing it in **home/<username>/.local/share/plasma/desktoptheme/**
+<img width="425" height="163" alt="Screenshot_20260503_115738" src="https://github.com/user-attachments/assets/0e70a85b-c147-44eb-9acf-86cf7d31b5f2" />
+
+Then enable it in Plasma Style Settings:
+<img width="1002" height="435" alt="Screenshot_20260503_115841" src="https://github.com/user-attachments/assets/7fcaacab-68cb-4e47-b269-cf2b2f8dd5ac" />
+
+
+***
+## 5. Konsole Transparency
 
 <img width="895" height="493" alt="Screenshot_20260503_114232" src="https://github.com/user-attachments/assets/3c0cb693-49aa-4ebd-9207-a0afa349bd27" />
 
@@ -52,7 +66,7 @@ Then configure the background to use blur and transparency:
 <img width="1310" height="761" alt="Screenshot_20260503_112605" src="https://github.com/user-attachments/assets/5146fa0d-a10a-4d5b-a593-04c936b45b15" />
 
 ***
-## 5. Firefox/Librewolf Tab Transparency
+## 6. Firefox/Librewolf Tab Transparency
 
 <img width="1280" height="119" alt="Screenshot_20260503_113949" src="https://github.com/user-attachments/assets/e83bc94b-f191-4b15-9aa8-6e504be97b34" />
 
@@ -72,7 +86,7 @@ Make a new folder called **chrome**
 Then inside of that folder, place my **userChrome.css** file from this repo. This should give you a transparent tabs bar in Firefox/Librewolf. You will need to **relaunch** your browser for it to work.
 
 ***
-## 6. Vesktop/BetterDiscord (Discord)
+## 7. Vesktop/BetterDiscord (Discord)
 
 I use Vesktop on my setup because it automatically updates discord with no reinstallation required, unlike BetterDiscord.
 
